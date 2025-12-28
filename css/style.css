@@ -1,5 +1,11 @@
 * { 
     font-family: Iosevka, monospace; 
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+}
+
+*::-webkit-scrollbar {
+    display: none;
 }
 
 :root {
