@@ -270,9 +270,9 @@ async function main () {
 
     await q.clearAll();
     await q.sleep(500);
-    await q.question("Failed is the first ever person to win ROTM twice");
+    await q.question("Failed is the first ever ricer to win ROTM twice");
     await q.sleep(500);
-    await q.question("Who is the *second* ever person to win ROTM twice?");
+    await q.question("Who is the *second* ever ricer to win ROTM twice?");
     await q.answers([
         "Axenide",
         "Xander",
@@ -404,7 +404,7 @@ async function main () {
     await q.waitNext();
 
     await q.clearAll();
-    await q.title("Blackjack");
+    await q.title("");
     await q.sleep(1000)
     await q.question("Before the quiz ends, I'm offering you *one* round of Blackjack (no split)");
     await q.sleep(1000)
