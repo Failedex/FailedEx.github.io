@@ -62,6 +62,7 @@ export class Topbar extends HTMLElement {
             "article": ["/blogs/index.html", "Blogs"],
             "experiment": ["/experiments/index.html", "Experiments"],
             "playing_cards": ["/blackjack/index.html", "Blackjack"],
+            "quiz": ["/quiz/index.html", "Ricing Quiz"],
             "Trophy": ["/achievements/index.html", "Achievements"]
         }
 
@@ -94,7 +95,7 @@ export class Topbar extends HTMLElement {
         const menutoggle = document.createElement("a");
         menutoggle.className = "button smallbutton";
         menutoggle.innerHTML = `<i class="material-symbols-outlined">Menu</i>`;
-        let menuheight = 225;
+        let menuheight = 270;
         menu.out = false;
         menutoggle.onclick = () => {
             if (!menu.out) {

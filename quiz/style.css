@@ -1,0 +1,234 @@
+
+.qgame {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 90%;
+    height: 90%;
+    flex-grow: 1;
+}
+
+.question {
+    flex-grow: 6;
+    flex-basis: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    transition: opacity 300ms;
+}
+
+.dualbox {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    --size: min(95%, 1200px);
+    width: var(--size);
+}
+
+.dualbox > * {
+    margin: 5px;
+    opacity: 0;
+    transition: 300ms;
+    cursor: pointer;
+    flex-grow: 1;
+    object-fit: cover;
+    width: 45%;
+}
+
+.answers {
+    flex-grow: 4;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    padding: 5px;
+    align-self: stretch;
+    flex-basis: 0;
+    transition: opacity 300ms;
+}
+
+@media (max-width: 600px) {
+    .answers {
+        grid-template-columns: 1fr;
+    }
+}
+
+.header {
+    transition: opacity 300ms;
+    margin: 10px;
+}
+
+.footer {
+    position: relative;
+    height: 50px;
+    align-self: stretch;
+    display: flex;
+    flex-direction: row-reverse;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.response {
+    position: absolute;
+    inset: 0;
+    margin: auto;
+    width: fit-content;
+    height: fit-content;
+    transition: opacity 300ms;
+    z-index: 0;
+}
+
+.answer {
+    all: unset;
+    margin: 5px;
+    padding: 5px;
+    background-color: var(--bg3);
+    text-align: center;
+    font-size: 20px;
+    transition: 400ms;
+    border-radius: var(--round);
+    border-width: 2px;
+    border-color: transparent;
+    border-style: solid;
+    opacity: 0;
+}
+
+.answer:hover {
+    cursor: pointer;
+    transform: scale(1.01, 1.01);
+}
+
+.answer:disabled {
+    background-color: var(--bg2);
+    transform: scale(1, 1);
+}
+
+.nextq {
+    all: unset;
+    margin: 5px;
+    padding: 5px;
+    text-align: center;
+    font-size: 20px;
+    transition: 500ms;
+    border-radius: var(--round);
+    background-color: transparent;
+    display: flex;
+    align-items: center;
+    z-index: 1;
+}
+
+.nextq:hover {
+    cursor: pointer;
+    background-color: var(--bg3);
+}
+
+.nextq:disabled {
+    cursor: not-allowed;
+    opacity: 0.5;
+    background-color: transparent;
+}
+
+.media {
+    --size: min(95%, 500px);
+    /* position: relative; */
+    /* margin-left: calc(50% - var(--size)/2); */
+    margin-top: 5px;
+    margin-bottom: 5px;
+    width: var(--size);
+    opacity: 0;
+    transition: 300ms;
+    cursor: pointer;
+}
+
+.inputbetcont {
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    align-self: stretch;
+    align-items: center;
+    gap: 10px;
+    transition: 400ms;
+    opacity: 0;
+}
+
+.slidercontainer {
+    /* width: 100%; */
+    flex-grow: 1;
+}
+
+.slider {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 100%;
+    height: 10px;
+    background: var(--bg3);
+    outline: none;
+    -webkit-transition: 200ms;
+    transition: opacity 200ms;
+    border-radius: var(--round);
+}
+
+
+.slider::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 15px;
+    height: 15px;
+    background: var(--fg);
+    border-radius: var(--round);
+    cursor: pointer;
+}
+
+.slider::-moz-range-thumb {
+    width: 15px;
+    height: 15px;
+    background: var(--fg);
+    border-radius: var(--round);
+    cursor: pointer;
+}
+
+.paper {
+    aspect-ratio: 1/1.41421;
+    background-color: white;
+    color: black;
+    padding: 1em 2em;
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    transition: 200ms;
+}
+
+.paper > h2 {
+    margin-top: 0.5em;
+    margin-bottom: 0.5em;
+}
+
+.row {
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+}
+.rate {
+    margin-left: auto;
+    margin-right: 1rem;
+    white-space: nowrap;
+}
+
+.grade {
+    color: red;
+    font-size: 40px;
+    transform: rotate(-20deg);
+    margin: 1em 0.4em;
+    text-decoration: underline;
+}
+
+*:has(> .grade) {
+    display: flex;
+    justify-content: flex-end;
+    align-items: flex-end;
+    flex-grow: 1;
+}
+
+ul {
+    padding-left: 30px;
+}

@@ -17,6 +17,7 @@
     --fg2: #525252;
     --acc: #ff7eb6;
     --blue: #78a9ff;
+    --green: #42be65;
     --round: 10px;
 }
 
@@ -26,7 +27,7 @@ html {
 
 body {
     background-color: var(--fg);
-    background-image: url("../assets/flowerbw.png");
+    /* background-image: url("../assets/flowerbw.png"); */
     background-position: center;
     background-repeat: no-repeat;
     background-size: cover;
