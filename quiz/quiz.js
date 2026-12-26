@@ -372,7 +372,7 @@ async function main () {
         "It successfully opens a window",
         "Stack overflow error",
         "Wrong type of expression error",
-        "A window opens, but is empty and very small"
+        "More than one window opens"
     ]);
     await q.respond("Yes recursion is indeed possible on Eww");
     await q.sleep(1500)
