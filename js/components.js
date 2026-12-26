@@ -23,7 +23,10 @@ export const tilemsg = (head, p, timeout=4000) => {
     <p>${p}</p>
     `;
     cont.appendChild(msg);
-    msg.className = "popup notifbox";
+    setTimeout(() => {
+        msg.className = "popup notifbox";
+    }, 10);
+    
     const close = () => {
         msg.className = "popup notifbox gone";
         setTimeout(() => {
